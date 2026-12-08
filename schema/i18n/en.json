@@ -1,0 +1,8 @@
+{
+  "plugin.cqhttp.name": "CQHTTP / OneBot 11",
+  "plugin.cqhttp.description": "Send QQ private messages through CQHTTP or OneBot 11.",
+  "plugin.cqhttp.access.serverUrl": "Server URL",
+  "plugin.cqhttp.access.token": "Application token",
+  "plugin.cqhttp.access.userId": "QQ user ID",
+  "plugin.cqhttp.notify.messagePrefix": "Message prefix"
+}

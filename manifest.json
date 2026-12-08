@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "cqhttp",
+  "binary": "cqhttp.exe",
+  "capability": "notify",
+  "description": "Send QQ private messages through CQHTTP or OneBot 11.",
+  "display_name_key": "plugin.cqhttp.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "cqhttp",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

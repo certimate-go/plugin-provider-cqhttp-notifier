@@ -1,0 +1,8 @@
+{
+  "plugin.cqhttp.name": "CQHTTP / OneBot 11",
+  "plugin.cqhttp.description": "通过 CQHTTP 或 OneBot 11 发送 QQ 私聊消息。",
+  "plugin.cqhttp.access.serverUrl": "服务器地址",
+  "plugin.cqhttp.access.token": "应用令牌",
+  "plugin.cqhttp.access.userId": "QQ 号码",
+  "plugin.cqhttp.notify.messagePrefix": "消息前缀"
+}
