@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cqhttp",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.cqhttp.access.serverUrl",
+        "required": true
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.cqhttp.access.token",
+        "secret": true
+      },
+      {
+        "name": "userId",
+        "valueType": "text",
+        "labelKey": "plugin.cqhttp.access.userId",
+        "required": true
+      }
+    ]
+  }
+}

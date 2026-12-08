@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cqhttp",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "messagePrefix",
+        "valueType": "text",
+        "labelKey": "plugin.cqhttp.notify.messagePrefix"
+      }
+    ]
+  }
+}
